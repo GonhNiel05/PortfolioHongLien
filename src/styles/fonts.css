@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=Sora:wght@400;500;600;700&display=swap");
+
+:root {
+	--font-sans: "Sora", ui-sans-serif, system-ui, sans-serif;
+	--font-display: "Bricolage Grotesque", "Sora", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+	font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+	font-family: var(--font-display);
+	letter-spacing: -0.02em;
+}
